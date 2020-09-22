@@ -1,0 +1,1 @@
+For checking EDS results really quick in your browser, [this console is very helpful](https://eds-api.ebscohost.com/Console)
